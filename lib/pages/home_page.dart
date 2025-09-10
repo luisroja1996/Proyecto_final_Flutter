@@ -130,6 +130,7 @@ class _MyHomePageState extends State<MyHomePage> {
         onPressed: () => _goToRegistration(),
         tooltip: 'Registrar producto',
         child: const Icon(Icons.add),
+        backgroundColor: Colors.greenAccent,
       ),
     );
   }

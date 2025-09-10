@@ -29,7 +29,7 @@ class _SplashScreenState extends State<SplashScreen> {
       body: Center(
         child: CircleAvatar(
           radius: 100,
-          backgroundImage: AssetImage('assets/images/tiendavirtual1.png'),
+          backgroundImage: AssetImage('assets/images/401143.png'),
         ),
       ),
     );
